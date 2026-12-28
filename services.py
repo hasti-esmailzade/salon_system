@@ -43,6 +43,10 @@ class AppointmentScheduler:
         if duration_minutes <= 0:
             raise ValidationError("Duration must be positive.")
 
+        # Overnight scheduling is not implemented yet (00:00-05:59).
+        if start_time.hour < 6:
+            raise ValidationError("Overnight appointments are not supported yet.")
+
         end_time = start_time + timedelta(minutes=duration_minutes)
 
         # Collision detection
