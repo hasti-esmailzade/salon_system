@@ -14,7 +14,7 @@ class SalonPricingCalculator:
         MembershipTier.STANDARD: 0.0,
         MembershipTier.SILVER: 0.10,
         MembershipTier.GOLD: 0.25,
-        MembershipTier.PLATINUM: 0.32
+        MembershipTier.PLATINUM: 0.35
     }
 
     @classmethod
