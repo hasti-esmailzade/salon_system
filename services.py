@@ -18,12 +18,16 @@ class SalonPricingCalculator:
     }
 
     @classmethod
+    def membership_discount(cls, membership: MembershipTier) -> float:
+        return cls.MEMBERSHIP_DISCOUNTS.get(membership, 0.0)
+
+    @classmethod
     def calculate_price(cls, service_type: ServiceType, membership: MembershipTier) -> float:
         base = cls.SERVICE_BASE_PRICES.get(service_type)
         if base is None:
             raise ValidationError(f"Unknown service: {service_type}")
 
-        discount = cls.MEMBERSHIP_DISCOUNTS.get(membership, 0.0)
+        discount = cls.membership_discount(membership)
         return round(base * (1.0 - discount), 2)
 
 
