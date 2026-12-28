@@ -13,8 +13,8 @@ class SalonPricingCalculator:
     MEMBERSHIP_DISCOUNTS = {
         MembershipTier.STANDARD: 0.0,
         MembershipTier.SILVER: 0.10,
-        MembershipTier.GOLD: 0.20,
-        MembershipTier.PLATINUM: 0.30
+        MembershipTier.GOLD: 0.22,
+        MembershipTier.PLATINUM: 0.35
     }
 
     @classmethod
