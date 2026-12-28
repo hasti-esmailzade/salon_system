@@ -1,4 +1,4 @@
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from enum import Enum
 from datetime import datetime, timedelta
 import uuid
@@ -36,7 +36,7 @@ class Appointment:
     therapist_id: str = ""
     room_number: int = 101
     service_type: ServiceType = ServiceType.SWEDISH_MASSAGE
-    start_time: datetime = datetime.utcnow()
+    start_time: datetime = field(default_factory=datetime.utcnow)
     duration_minutes: int = 60
     final_price: float = 0.0
 
