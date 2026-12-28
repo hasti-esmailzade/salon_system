@@ -5,3 +5,8 @@ __pycache__/
 htmlcov/
 venv/
 .env
+
+# Generated invoices and financial reports
+invoices/
+*.pdf
+!sample_invoice.pdf
