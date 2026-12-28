@@ -14,3 +14,27 @@ python -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 pytest
+
+## Loyalty rates after the merge
+
+| Tier | Discount |
+| --- | ---: |
+| Standard | 0% |
+| Silver | 10% |
+| Gold | 25% |
+| Platinum | 35% |
+
+The rates for Gold and Platinum are illustrative values selected for the
+merge-conflict exercise. Overnight bookings between 00:00 and 05:59 are
+not supported; the 02:00 booking test is marked as a strict expected failure.
+
+## Run checks
+
+```bash
+python -m pip install -r requirements.txt
+python -m pytest -ra
+python -m pytest --cov=services --cov=models --cov=exceptions --cov-report=term-missing
+```
+
+The test suite covers therapist and room collisions, the complete price
+matrix, fixture composition, hot-stone bookings and overnight xfail.
