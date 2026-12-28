@@ -68,3 +68,9 @@ class AppointmentScheduler:
         self.appointments.append(appt)
         client.visits_count += 1
         return appt
+
+    def book_hot_stone_appointment(self, client: Client, therapist: Therapist,
+                                   room: int, start_time: datetime,
+                                   duration_minutes: int = 60) -> Appointment:
+        return self.book_appointment(client, therapist, room, ServiceType.HOT_STONE,
+                                     start_time, duration_minutes)
