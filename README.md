@@ -1,6 +1,6 @@
 # Wellness & Massage Salon Management System
 
-A standalone software system for managing client appointments, therapist allocations, and tiered loyalty discounts.
+A Python domain-layer coursework project for managing client appointments, therapist allocations, room scheduling, and tiered loyalty discounts. It focuses on business rules and automated testing rather than a graphical or web interface.
 
 ## Structure
 * `models.py`: Clients, Therapists, Appointments, and Membership tiers.
