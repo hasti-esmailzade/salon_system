@@ -1,5 +1,7 @@
 # Wellness & Massage Salon Management System
 
+[![CI](https://github.com/hasti-esmailzade/salon_system/actions/workflows/ci.yml/badge.svg)](https://github.com/hasti-esmailzade/salon_system/actions/workflows/ci.yml)
+
 A Python domain-layer coursework project for managing client appointments, therapist allocations, room scheduling, and tiered loyalty discounts. It focuses on business rules and automated testing rather than a graphical or web interface.
 
 ## Structure
